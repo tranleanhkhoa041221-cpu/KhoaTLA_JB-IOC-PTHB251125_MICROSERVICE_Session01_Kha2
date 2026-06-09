@@ -1,0 +1,11 @@
+Kiến trúc	Ưu điểm	                                                  Nhược điểm / Thách thức
+Monolith	- Phát triển nhanh giai đoạn đầu                          - Khó mở rộng khi hệ thống lớn
+                - Đơn giản, dễ debug & test                               - Tightly coupled: khó thay đổi công nghệ
+                - Chi phí khởi đầu thấp                                   - Một lỗi có thể làm sập toàn bộ hệ thống
+                - Triển khai dễ dàng (một gói duy nhất)	                  - Khó phân chia cho nhiều team
+              
+Microservices	- Dịch vụ độc lập, dễ mở rộng theo nhu cầu                - Độ trễ mạng do gọi API giữa services
+                - Cho phép dùng công nghệ khác nhau cho từng service      - Quản lý dữ liệu phân tán, khó đảm bảo tính nhất quán
+                - Triển khai độc lập, giảm rủi ro toàn hệ thống           - Debug phức tạp hơn
+                - Tăng tốc độ đổi mới, phù hợp CI/CD	                  - Yêu cầu đội ngũ DevOps có kỹ năng cao 
+                                                                          - Chi phí hạ tầng và giám sát tăng mạnh
